@@ -1,4 +1,4 @@
-The following is a list of every accidental which is supported by this plugin, along with the number of EDO steps by which the notes are modified.
+The following is a list of every accidental which is supported by this plugin, along with the number of EDO steps by which they modify a note.
 
 | Accidental | Name | EDO Steps |
 | ---------- | ---- | --------- |
