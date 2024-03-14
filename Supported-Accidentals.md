@@ -1,5 +1,6 @@
-The following is a list of every accidental which is supported by this plugin, along with the number of EDO steps by which they modify a note.
+The following are the lists of every accidental which is supported by this plugin, along with the number of EDO steps by which they modify a note.
 
+## Stein-Zimmermann Accidentals
 | Accidental | Name | EDO Steps |
 | ---------- | ---- | --------- |
 | ![doubleFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/aed40ea1-31b3-4ce8-97a3-c737ec7dc51c) | Double Flat | -4 |
