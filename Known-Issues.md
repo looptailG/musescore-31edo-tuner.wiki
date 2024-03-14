@@ -6,7 +6,7 @@ In Musescore3 microtonal accidentals are graphic only, and don't affect playback
 
 This could cause the plugin to apply the incorrect tuning offset.  To avoid this issue there are a couple of workarounds:
 
-- Write the correct accidental with the score displayed at concert pitch, and run the plugin.  At this point you can turn the concert pitch option off, and replace the accidentals that have to be replaced.  Since they don't affect playback, you will have a score with both the correct notation and playback.
+- Write the correct accidental with the score displayed at concert pitch, and run the plugin.  At this point you can turn the concert pitch option off, and replace the accidentals that have to be replaced.  Since they don't affect playback, you will have a score with both correct notation and playback.
 
 - You can write using only single and double sharps and flats, since those accidentals are handled correctly when switching between concert pitch on and off.
 
