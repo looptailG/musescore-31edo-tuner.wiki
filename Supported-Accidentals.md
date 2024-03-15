@@ -22,3 +22,7 @@ The following are the lists of every accidental which is supported by this plugi
 ## Spartan Sagittal Accidentals
 | Accidental | Name | EDO Steps |
 | ---------- | ---- | --------- |
+| ![quarterToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/f5cc797e-e077-46f5-99ef-7c44aec30d91) | Quarter Tone Up | +1 |
+| ![quarterToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/40014523-ab34-4e7e-8992-d452b4869820) | Quarter Tone Down | -1 |
+| ![halfToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9cd501d9-4b25-4e43-bdf7-4bfc045c80c0) | Half Tone Up | +2 |
+| ![halfToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/87bcb33a-6249-4fa6-bb0c-ef127d00da3f) | Half Tone Down | -2 |
