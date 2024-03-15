@@ -26,3 +26,5 @@ The following are the lists of every accidental which is supported by this plugi
 | ![quarterToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/40014523-ab34-4e7e-8992-d452b4869820) | Quarter Tone Down | -1 |
 | ![halfToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9cd501d9-4b25-4e43-bdf7-4bfc045c80c0) | Half Tone Up | +2 |
 | ![halfToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/87bcb33a-6249-4fa6-bb0c-ef127d00da3f) | Half Tone Down | -2 |
+
+The other two kinds of sagittal accidentals that are used to notate 31EDO, three quarter tones up/down and whole tone up/down, are currently not well supported by Musescore, and not available to be tuned by this plugin.
