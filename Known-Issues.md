@@ -15,6 +15,6 @@ In Musescore4 microtonal accidentals affect playback, but due to a [bug](https:/
 
 This could cause the plugin to apply the incorrect tuning offset.  To avoid this issue there are a couple of workarounds:
 
-- Write the correct accidental with the score displayed at concert pitch, and run the plugin.  At this point you can turn the concert pitch option off. Unfortunately, since microtonal accidentals affect playback, you can't replace them as you would do in Musescore3, so this method leaves you with a score having the correct playback, but wrong notation.
+- Write the correct accidental with the score displayed at concert pitch, and run the plugin.  At this point you can turn the concert pitch option off.  Unfortunately, since microtonal accidentals affect playback, you can't replace them as you would do in Musescore3, so this method leaves you with a score having the correct playback, but wrong notation.
 
 - You can write using only single and double sharps and flats, since those accidentals are handled correctly when switching between concert pitch on and off.
