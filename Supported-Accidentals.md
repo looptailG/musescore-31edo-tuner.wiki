@@ -2,7 +2,7 @@ The following are the lists of every accidental which is supported by this plugi
 
 ## Standard Accidentals
 | Accidental | Name | EDO Steps |
-| ---------- | ---- | --------- |
+| :--------: | ---- | --------: |
 | ![flat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/5fe008de-b58c-4ad4-bec7-51449c2050f4) | Flat | -2 |
 | ![natural](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/c6cdc0e1-6771-4f82-b4b7-b6d1fdfe0b35) | Natural | 0 |
 | ![sharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/8d63ed6d-6495-4f73-a4f5-2c2dde707008) | Sharp | +2 |
@@ -13,7 +13,7 @@ The following are the lists of every accidental which is supported by this plugi
 
 ## Stein-Zimmermann Accidentals
 | Accidental | Name | EDO Steps |
-| ---------- | ---- | --------- |
+| :--------: | ---- | --------: |
 | ![halfFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/2324736a-ccb3-4ebe-b8e2-4480019a3a93) | Half Flat | -1 |
 | ![sesquiFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/562b6267-9f08-417e-a8e5-5960f48c105b) | Sesqui Flat | -3 |
 | ![halfSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/e903afe2-8625-442d-b8ab-5914eac0ecba) | Half Sharp | +1 |
@@ -21,7 +21,7 @@ The following are the lists of every accidental which is supported by this plugi
 
 ## Spartan Sagittal Accidentals
 | Accidental | Name | EDO Steps |
-| ---------- | ---- | --------- |
+| :--------: | ---- | --------: |
 | ![quarterToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/f5cc797e-e077-46f5-99ef-7c44aec30d91) | Quarter Tone Up | +1 |
 | ![quarterToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/40014523-ab34-4e7e-8992-d452b4869820) | Quarter Tone Down | -1 |
 | ![halfToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9cd501d9-4b25-4e43-bdf7-4bfc045c80c0) | Half Tone Up | +2 |
