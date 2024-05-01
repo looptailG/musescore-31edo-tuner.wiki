@@ -10,6 +10,13 @@ The following are the lists of every accidental which is supported by this plugi
 | ![doubleFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/aed40ea1-31b3-4ce8-97a3-c737ec7dc51c) | Double Flat | -4 |
 | ![naturalFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/a1bcec2e-4a47-47be-ae89-c88b22b38cea) | Natural Flat | -2 |
 | ![naturalSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/35321944-a830-40e2-9dc0-57757ad66f0f) | Natural Sharp | +2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/c76a8e1b-0add-479e-91d0-19cd37782b13) | Triple Sharp | +4 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/eefd0db8-98ed-4e4f-86db-ac1782e0c6e2) | Triple Flat | -6 |
+
+## Gould Arrow Quartertone Accidentals
+| Accidental | Name | EDO Steps |
+| :--------: | ---- | --------: |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/d218a412-4d7e-44b8-922e-2da52a083a68) | Arrow Down | -1 |
 
 ## Stein-Zimmermann Accidentals
 | Accidental | Name | EDO Steps |
@@ -18,6 +25,11 @@ The following are the lists of every accidental which is supported by this plugi
 | ![sesquiFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/562b6267-9f08-417e-a8e5-5960f48c105b) | Sesqui Flat | -3 |
 | ![halfSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/e903afe2-8625-442d-b8ab-5914eac0ecba) | Half Sharp | +1 |
 | ![sesquiSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/b167b72d-6b81-46b5-8dd7-e85dbf40ac6c) | Sesqui Sharp | +3|
+
+## Extended Helmholtz-Ellis Accidentals
+| Accidental | Name | EDO Steps |
+| :--------: | ---- | --------: |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/7a5fca38-f122-42b4-8c1a-cb39467733da) | Lower by 1 Septimal Comma | -1 |
 
 ## Spartan Sagittal Accidentals
 | Accidental | Name | EDO Steps |
