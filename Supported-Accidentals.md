@@ -4,13 +4,13 @@ The following are the lists of every accidental which is supported by this plugi
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
 | ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/eefd0db8-98ed-4e4f-86db-ac1782e0c6e2) | Triple Flat | -6 |
-| ![doubleFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/aed40ea1-31b3-4ce8-97a3-c737ec7dc51c) | Double Flat | -4 |
-| ![flat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/5fe008de-b58c-4ad4-bec7-51449c2050f4) | Flat | -2 |
-| ![naturalFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/a1bcec2e-4a47-47be-ae89-c88b22b38cea) | Natural Flat | -2 |
-| ![natural](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/c6cdc0e1-6771-4f82-b4b7-b6d1fdfe0b35) | Natural | 0 |
-| ![sharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/8d63ed6d-6495-4f73-a4f5-2c2dde707008) | Sharp | +2 |
-| ![naturalSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/35321944-a830-40e2-9dc0-57757ad66f0f) | Natural Sharp | +2 |
-| ![doubleSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/83bbb0e3-00e3-4ed6-b57d-ac679d757401) | Double Sharp | +4 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/fd74d8c7-4aad-433b-880d-c2fe7e85fd72) | Double Flat | -4 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/1f616471-b5b6-42e9-88c5-a3f617ce3cf1) | Flat | -2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/3e8805af-6c0b-40cd-ac7e-3d43ceff263a) | Natural Flat | -2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/89e7277f-d798-4479-b222-dc88e3d814bc) | Natural | 0 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/f861063b-777f-4572-b001-0938f3765d73) | Sharp | +2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/a90c828a-d3b0-4abc-826c-55cb8fe00641) | Natural Sharp | +2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/de28666a-2dd2-46a0-a305-5cca0b49e5fe) | Double Sharp | +4 |
 | ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/c76a8e1b-0add-479e-91d0-19cd37782b13) | Triple Sharp | +6 |
 
 ## Gould Arrow Quartertone Accidentals
@@ -21,10 +21,10 @@ The following are the lists of every accidental which is supported by this plugi
 ## Stein-Zimmermann Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
-| ![sesquiFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/562b6267-9f08-417e-a8e5-5960f48c105b) | Sesqui Flat | -3 |
-| ![halfFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/2324736a-ccb3-4ebe-b8e2-4480019a3a93) | Half Flat | -1 |
-| ![halfSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/e903afe2-8625-442d-b8ab-5914eac0ecba) | Half Sharp | +1 |
-| ![sesquiSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/b167b72d-6b81-46b5-8dd7-e85dbf40ac6c) | Sesqui Sharp | +3|
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/471f310c-e7a4-4fbc-9912-77074e96144b) | Sesqui Flat | -3 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/aa5aa634-e94e-4530-8beb-355ba18ff593) | Half Flat | -1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9d2c4be2-6443-4f80-be3a-5526db8ef7c2) | Half Sharp | +1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/dd4f8fbc-713e-41fe-a1b4-2060a97b7f1d) | Sesqui Sharp | +3|
 
 ## Extended Helmholtz-Ellis Accidentals
 | Accidental | Name | EDO Steps |
@@ -34,9 +34,9 @@ The following are the lists of every accidental which is supported by this plugi
 ## Spartan Sagittal Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
-| ![halfToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/87bcb33a-6249-4fa6-bb0c-ef127d00da3f) | Half Tone Down | -2 |
-| ![quarterToneDown](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/40014523-ab34-4e7e-8992-d452b4869820) | Quarter Tone Down | -1 |
-| ![quarterToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/f5cc797e-e077-46f5-99ef-7c44aec30d91) | Quarter Tone Up | +1 |
-| ![halfToneUp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9cd501d9-4b25-4e43-bdf7-4bfc045c80c0) | Half Tone Up | +2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9c3aa60e-23a1-4a93-9900-8d3d75b89e1f) | Half Tone Down | -2 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/95297533-ee2c-4ee4-bc8d-7b5eca2fab81) | Quarter Tone Down | -1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/96636e42-3868-44b8-abd1-066dce086e76) | Quarter Tone Up | +1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/e168c130-79aa-4329-be17-b17feea43992) | Half Tone Up | +2 |
 
 The other two kinds of sagittal accidentals that are used to notate 31EDO, three quarter tones up/down and whole tone up/down, are currently not well supported by Musescore, and not available to be tuned by this plugin.
