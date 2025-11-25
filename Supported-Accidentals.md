@@ -16,20 +16,20 @@ The following are the lists of every accidental which is supported by this plugi
 ## Gould Arrow Quartertone Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
-| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/d218a412-4d7e-44b8-922e-2da52a083a68) | Arrow Down | -1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/d218a412-4d7e-44b8-922e-2da52a083a68) | Arrow Down (lower by one quarter-tone) | -1 |
 
 ## Stein-Zimmermann Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
-| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/471f310c-e7a4-4fbc-9912-77074e96144b) | Sesqui Flat | -3 |
-| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/aa5aa634-e94e-4530-8beb-355ba18ff593) | Half Flat | -1 |
-| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9d2c4be2-6443-4f80-be3a-5526db8ef7c2) | Half Sharp | +1 |
-| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/dd4f8fbc-713e-41fe-a1b4-2060a97b7f1d) | Sesqui Sharp | +3|
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/471f310c-e7a4-4fbc-9912-77074e96144b) | Reversed Flat and Flat (three-quarter-tones flat) (Zimmerman) | -3 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/aa5aa634-e94e-4530-8beb-355ba18ff593) | Reversed Flat (quarter-tone flat) (Stein) | -1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/9d2c4be2-6443-4f80-be3a-5526db8ef7c2) | Half Sharp (quarter-tone sharp) (Stein) | +1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/dd4f8fbc-713e-41fe-a1b4-2060a97b7f1d) | One and a Half Sharps (three-quarter-tones sharp) (Stein) | +3|
 
 ## Extended Helmholtz-Ellis Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
-| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/7a5fca38-f122-42b4-8c1a-cb39467733da) | Lower by 1 Septimal Comma | -1 |
+| ![image](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/7a5fca38-f122-42b4-8c1a-cb39467733da) | Lower by one Septimal Comma | -1 |
 
 ## Spartan Sagittal Accidentals
 | Accidental | Name | EDO Steps |
